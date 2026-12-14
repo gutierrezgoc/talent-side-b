@@ -1,12 +1,12 @@
 package com.sideb.backend.model;
-
 import java.math.BigDecimal;
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import jakarta.persistence.CheckConstraint;
+import jakarta.persistence.Column;
 
 @Entity
 @Table(name = "products")
@@ -20,8 +20,15 @@ public class Product {
     private String artist;
     private String genre;
     private String format;
+    
+    @Column(nullable = false, precision = 10, scale = 2,
+        check = @CheckConstraint(constraint = "price >= 0"))
     private BigDecimal price;
+
+    @Column(nullable = false,
+        check = @CheckConstraint(constraint = "stock >= 0"))
     private Integer stock;
+
     private String imageUrl;
 
     public Product() {

@@ -11,6 +11,8 @@ services:
       SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
       SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE}
       LOGGING_LEVEL_ROOT: ${LOG_LEVEL}
+      SHIPPING_COST: ${SHIPPING_COST}
+      FREE_SHIPPING_THRESHOLD: ${FREE_SHIPPING_THRESHOLD}
     depends_on:
       database:
         condition: service_healthy
