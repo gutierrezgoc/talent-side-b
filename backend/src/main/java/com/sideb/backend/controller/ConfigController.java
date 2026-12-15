@@ -1,10 +1,5 @@
 package com.sideb.backend.controller;
 
-public class ConfigController {
-    
-}
-package com.sideb.backend.controller;
-
 import java.math.BigDecimal;
 import java.util.Map;
 

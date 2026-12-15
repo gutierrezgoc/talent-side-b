@@ -1,0 +1,40 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #262323;
+  background-color: #f5f0e8;
+
+  --primary: #722f37;
+  --primary-hover: #542129;
+  --background: #f5f0e8;
+  --surface: #ffffff;
+  --dark: #211f1f;
+  --muted: #77716c;
+  --border: #ded8cf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
